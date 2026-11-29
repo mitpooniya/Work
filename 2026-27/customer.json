@@ -450,6 +450,16 @@
       "village": "Kalana",
       "date": "2026-11-27",
       "paymentDone": false
+    },
+    {
+      "id": "_gozr74fyp",
+      "firstName": "रमेश",
+      "lastName": "महला",
+      "number": "null",
+      "amount": 600,
+      "village": "Dungrana",
+      "date": "2026-11-28",
+      "paymentDone": false
     }
   ],
   "history": [
@@ -770,6 +780,12 @@
       "type": "Customer Created",
       "message": "Record created with balance ₹500 at Kalana sector on 27/11/2026",
       "timestamp": "2026-11-27T14:41:53.272Z"
+    },
+    {
+      "userId": "_gozr74fyp",
+      "type": "Customer Created",
+      "message": "Record created with balance ₹600 at Dungrana sector on 28/11/2026",
+      "timestamp": "2026-11-29T14:40:56.559Z"
     }
   ]
 }
