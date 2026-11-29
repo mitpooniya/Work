@@ -460,6 +460,16 @@
       "village": "Dungrana",
       "date": "2026-11-28",
       "paymentDone": false
+    },
+    {
+      "id": "_bma997x8c",
+      "firstName": "शंकर",
+      "lastName": "दईया",
+      "number": "null",
+      "amount": 700,
+      "village": "Kalana",
+      "date": "2026-11-28",
+      "paymentDone": false
     }
   ],
   "history": [
@@ -786,6 +796,12 @@
       "type": "Customer Created",
       "message": "Record created with balance ₹600 at Dungrana sector on 28/11/2026",
       "timestamp": "2026-11-29T14:40:56.559Z"
+    },
+    {
+      "userId": "_bma997x8c",
+      "type": "Customer Created",
+      "message": "Record created with balance ₹700 at Kalana sector on 28/11/2026",
+      "timestamp": "2026-11-29T14:41:42.060Z"
     }
   ]
 }
