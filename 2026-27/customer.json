@@ -480,6 +480,16 @@
       "village": "Dungrana",
       "date": "2026-11-29",
       "paymentDone": false
+    },
+    {
+      "id": "_5bcau5v52",
+      "firstName": "पन्नाराम",
+      "lastName": "चोपड़ा",
+      "number": "null",
+      "amount": 500,
+      "village": "Dungrana",
+      "date": "2026-11-29",
+      "paymentDone": false
     }
   ],
   "history": [
@@ -818,6 +828,12 @@
       "type": "Customer Created",
       "message": "Record created with balance ₹1600 at Dungrana sector on 29/11/2026",
       "timestamp": "2026-11-29T14:42:30.650Z"
+    },
+    {
+      "userId": "_5bcau5v52",
+      "type": "Customer Created",
+      "message": "Record created with balance ₹500 at Dungrana sector on 29/11/2026",
+      "timestamp": "2026-11-29T14:43:15.869Z"
     }
   ]
 }
