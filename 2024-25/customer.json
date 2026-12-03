@@ -5,11 +5,20 @@
       "firstName": "Eueu",
       "lastName": "Jahw",
       "number": "null",
-      "amount": 200,
+      "amount": 700,
       "village": "Dungrana",
       "date": "2026-12-03",
       "paymentDone": false
     }
   ],
-  "history": []
+  "history": [
+    {
+      "userId": "_o0bwxyjd4",
+      "actionType": "amount_updated",
+      "oldAmount": 200,
+      "newAmount": 700,
+      "amountDelta": 500,
+      "date": "2026-12-03"
+    }
+  ]
 }
