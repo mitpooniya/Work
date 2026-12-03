@@ -219,7 +219,7 @@
       "amount": 1000,
       "village": "Kalana",
       "date": "2026-11-13",
-      "paymentDone": false
+      "paymentDone": true
     },
     {
       "id": "_fi8nime52",
@@ -850,6 +850,12 @@
       "type": "Customer Created",
       "message": "Record created with balance ₹1000 at Kalana sector on 29/11/2026",
       "timestamp": "2026-11-29T14:43:44.235Z"
+    },
+    {
+      "userId": "_cspsf7mb2",
+      "actionType": "payment_paid",
+      "paymentAmount": 1000,
+      "date": "2026-12-03"
     }
   ]
 }
