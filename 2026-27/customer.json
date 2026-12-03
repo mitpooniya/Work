@@ -550,6 +550,16 @@
       "village": "Kalana",
       "date": "2026-12-02",
       "paymentDone": false
+    },
+    {
+      "id": "_mzcfnkdxv",
+      "firstName": "आदराम",
+      "lastName": "कुम्हार",
+      "number": "null",
+      "amount": 400,
+      "village": "Kalana",
+      "date": "2026-12-02",
+      "paymentDone": false
     }
   ],
   "history": [
