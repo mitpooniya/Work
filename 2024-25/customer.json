@@ -5,11 +5,20 @@
       "firstName": "कृष्ण",
       "lastName": "शर्मा",
       "number": "null",
-      "amount": 500,
+      "amount": 800,
       "village": "Rakhi",
       "date": "2026-12-03",
       "paymentDone": false
     }
   ],
-  "history": []
+  "history": [
+    {
+      "userId": "_8ylvhmpw2",
+      "actionType": "amount_updated",
+      "oldAmount": 500,
+      "newAmount": 800,
+      "amountDelta": 300,
+      "date": "2026-12-03"
+    }
+  ]
 }
