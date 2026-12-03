@@ -4,10 +4,10 @@
       "id": "_o0bwxyjd4",
       "firstName": "Eueu3je",
       "lastName": "Jahwwywh",
-      "number": "null",
-      "amount": 700,
-      "village": "Kalana",
-      "date": "2026-12-02",
+      "number": "7949494949",
+      "amount": 1200,
+      "village": "Gunjasari",
+      "date": "2026-12-01",
       "paymentDone": false
     }
   ],
@@ -57,6 +57,37 @@
           "newVal": "Eueu3je Jahwwywh"
         }
       ],
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_o0bwxyjd4",
+      "actionType": "details_updated",
+      "shortLabel": "Mobile, Village, Date Updated",
+      "fieldDiffs": [
+        {
+          "field": "Mobile Number",
+          "oldVal": "Not Provided",
+          "newVal": "7949494949"
+        },
+        {
+          "field": "Village Sector",
+          "oldVal": "Kalana",
+          "newVal": "Gunjasari"
+        },
+        {
+          "field": "Record Date",
+          "oldVal": "02/12/2026",
+          "newVal": "01/12/2026"
+        }
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_o0bwxyjd4",
+      "actionType": "amount_updated",
+      "oldAmount": 700,
+      "newAmount": 1200,
+      "amountDelta": 500,
       "date": "2026-12-03"
     }
   ]
