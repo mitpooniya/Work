@@ -10,16 +10,6 @@
       "date": "2026-12-03",
       "paymentDone": true,
       "movedToSession": "2026-27"
-    },
-    {
-      "id": "_0ubk0q5a3",
-      "firstName": "फोजी6",
-      "lastName": "शर्मा",
-      "number": "666",
-      "amount": 1000,
-      "village": "Dungrana",
-      "date": "2026-12-11",
-      "paymentDone": false
     }
   ],
   "history": [
@@ -29,22 +19,6 @@
       "oldAmount": 500,
       "newAmount": 800,
       "amountDelta": 300,
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_0ubk0q5a3",
-      "actionType": "amount_updated",
-      "oldAmount": 1200,
-      "newAmount": 1500,
-      "amountDelta": 300,
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_0ubk0q5a3",
-      "actionType": "amount_updated",
-      "oldAmount": 1500,
-      "newAmount": 1000,
-      "amountDelta": -500,
       "date": "2026-12-03"
     }
   ]
