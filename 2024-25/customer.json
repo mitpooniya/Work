@@ -6,7 +6,7 @@
       "lastName": "Jahw",
       "number": "null",
       "amount": 700,
-      "village": "Dungrana",
+      "village": "Kalana",
       "date": "2026-12-03",
       "paymentDone": false
     }
@@ -18,6 +18,19 @@
       "oldAmount": 200,
       "newAmount": 700,
       "amountDelta": 500,
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_o0bwxyjd4",
+      "actionType": "details_updated",
+      "shortLabel": "Village Updated",
+      "fieldDiffs": [
+        {
+          "field": "Village Sector",
+          "oldVal": "Dungrana",
+          "newVal": "Kalana"
+        }
+      ],
       "date": "2026-12-03"
     }
   ]
