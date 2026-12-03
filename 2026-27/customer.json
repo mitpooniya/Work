@@ -509,7 +509,7 @@
       "amount": 1000,
       "village": "Rakhi",
       "date": "2026-12-03",
-      "paymentDone": false,
+      "paymentDone": true,
       "importedFrom": "2024-25",
       "linkedSource": {
         "session": "2024-25",
@@ -887,6 +887,12 @@
       "addedAmount": 200,
       "finalAmount": 1000,
       "oldDate": "03/12/2026",
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_nanmjdh5y",
+      "actionType": "payment_paid",
+      "paymentAmount": 1000,
       "date": "2026-12-03"
     }
   ]
