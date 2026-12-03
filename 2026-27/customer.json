@@ -500,16 +500,6 @@
       "village": "Kalana",
       "date": "2026-11-29",
       "paymentDone": false
-    },
-    {
-      "id": "_m1u3re7kd",
-      "firstName": "Delete",
-      "lastName": "H",
-      "number": "null",
-      "amount": 800,
-      "village": "Kalana",
-      "date": "2026-12-03",
-      "paymentDone": true
     }
   ],
   "history": [
@@ -865,20 +855,6 @@
       "userId": "_cspsf7mb2",
       "actionType": "payment_paid",
       "paymentAmount": 1000,
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_m1u3re7kd",
-      "actionType": "amount_updated",
-      "oldAmount": 200,
-      "newAmount": 800,
-      "amountDelta": 600,
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_m1u3re7kd",
-      "actionType": "payment_paid",
-      "paymentAmount": 800,
       "date": "2026-12-03"
     }
   ]
