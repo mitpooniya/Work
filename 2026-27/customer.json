@@ -580,6 +580,16 @@
       "village": "Dungrana",
       "date": "2026-12-03",
       "paymentDone": false
+    },
+    {
+      "id": "_uk78092lq",
+      "firstName": "शंकर",
+      "lastName": "कस्वा",
+      "number": "null",
+      "amount": 1000,
+      "village": "Kalana",
+      "date": "2026-12-03",
+      "paymentDone": false
     }
   ],
   "history": [
