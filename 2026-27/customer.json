@@ -500,28 +500,6 @@
       "village": "Kalana",
       "date": "2026-11-29",
       "paymentDone": false
-    },
-    {
-      "id": "_nanmjdh5y",
-      "firstName": "कृष्ण",
-      "lastName": "शर्मा",
-      "number": "8094881221",
-      "amount": 1000,
-      "village": "Rakhi",
-      "date": "2026-12-03",
-      "paymentDone": true,
-      "importedFrom": "2024-25",
-      "linkedSource": {
-        "session": "2024-25",
-        "customerId": "_8ylvhmpw2"
-      },
-      "importDetails": {
-        "fromSession": "2024-25",
-        "oldAmount": 800,
-        "addedAmount": 200,
-        "finalAmount": 1000,
-        "oldDate": "03/12/2026"
-      }
     }
   ],
   "history": [
@@ -875,22 +853,6 @@
     },
     {
       "userId": "_cspsf7mb2",
-      "actionType": "payment_paid",
-      "paymentAmount": 1000,
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_nanmjdh5y",
-      "actionType": "import",
-      "fromSession": "2024-25",
-      "oldAmount": 800,
-      "addedAmount": 200,
-      "finalAmount": 1000,
-      "oldDate": "03/12/2026",
-      "date": "2026-12-03"
-    },
-    {
-      "userId": "_nanmjdh5y",
       "actionType": "payment_paid",
       "paymentAmount": 1000,
       "date": "2026-12-03"
