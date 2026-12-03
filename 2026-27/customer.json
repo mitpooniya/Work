@@ -500,6 +500,16 @@
       "village": "Kalana",
       "date": "2026-11-29",
       "paymentDone": false
+    },
+    {
+      "id": "_m1u3re7kd",
+      "firstName": "Delete",
+      "lastName": "H",
+      "number": "null",
+      "amount": 200,
+      "village": "Kalana",
+      "date": "2026-12-03",
+      "paymentDone": false
     }
   ],
   "history": [
