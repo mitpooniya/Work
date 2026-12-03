@@ -5,11 +5,20 @@
       "firstName": "N",
       "lastName": "G",
       "number": "null",
-      "amount": 200,
+      "amount": 400,
       "village": "Dungrana",
       "date": "2026-12-03",
       "paymentDone": false
     }
   ],
-  "history": []
+  "history": [
+    {
+      "userId": "_71t64kawe",
+      "actionType": "amount_updated",
+      "oldAmount": 200,
+      "newAmount": 400,
+      "amountDelta": 200,
+      "date": "2026-12-03"
+    }
+  ]
 }
