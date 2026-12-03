@@ -1,25 +1,4 @@
 {
-  "customers": [
-    {
-      "id": "_8ylvhmpw2",
-      "firstName": "कृष्ण",
-      "lastName": "शर्मा",
-      "number": "8094881221",
-      "amount": 800,
-      "village": "Rakhi",
-      "date": "2026-12-03",
-      "paymentDone": true,
-      "movedToSession": "2026-27"
-    }
-  ],
-  "history": [
-    {
-      "userId": "_8ylvhmpw2",
-      "actionType": "amount_updated",
-      "oldAmount": 500,
-      "newAmount": 800,
-      "amountDelta": 300,
-      "date": "2026-12-03"
-    }
-  ]
+  "customers": [],
+  "history": []
 }
