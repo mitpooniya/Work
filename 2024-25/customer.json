@@ -1,4 +1,15 @@
 {
-  "customers": [],
+  "customers": [
+    {
+      "id": "_o0bwxyjd4",
+      "firstName": "Eueu",
+      "lastName": "Jahw",
+      "number": "null",
+      "amount": 200,
+      "village": "Dungrana",
+      "date": "2026-12-03",
+      "paymentDone": false
+    }
+  ],
   "history": []
 }
