@@ -500,6 +500,16 @@
       "village": "Kalana",
       "date": "2026-11-29",
       "paymentDone": false
+    },
+    {
+      "id": "_p3pxnjs5b",
+      "firstName": "सुभाष",
+      "lastName": "भाकर",
+      "number": "null",
+      "amount": 3000,
+      "village": "Kalana",
+      "date": "2026-11-30",
+      "paymentDone": false
     }
   ],
   "history": [
