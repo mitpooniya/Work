@@ -8,7 +8,8 @@
       "amount": 800,
       "village": "Rakhi",
       "date": "2026-12-03",
-      "paymentDone": false
+      "paymentDone": false,
+      "movedToSession": "2026-27"
     }
   ],
   "history": [
