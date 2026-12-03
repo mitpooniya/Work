@@ -16,7 +16,7 @@
       "firstName": "फोजी",
       "lastName": "शर्मा",
       "number": "null",
-      "amount": 1200,
+      "amount": 1500,
       "village": "Kalana",
       "date": "2026-12-03",
       "paymentDone": false
@@ -28,6 +28,14 @@
       "actionType": "amount_updated",
       "oldAmount": 500,
       "newAmount": 800,
+      "amountDelta": 300,
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_0ubk0q5a3",
+      "actionType": "amount_updated",
+      "oldAmount": 1200,
+      "newAmount": 1500,
       "amountDelta": 300,
       "date": "2026-12-03"
     }
