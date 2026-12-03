@@ -1,4 +1,15 @@
 {
-  "customers": [],
+  "customers": [
+    {
+      "id": "_8ylvhmpw2",
+      "firstName": "कृष्ण",
+      "lastName": "शर्मा",
+      "number": "null",
+      "amount": 500,
+      "village": "Rakhi",
+      "date": "2026-12-03",
+      "paymentDone": false
+    }
+  ],
   "history": []
 }
