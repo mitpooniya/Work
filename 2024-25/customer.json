@@ -2,8 +2,8 @@
   "customers": [
     {
       "id": "_o0bwxyjd4",
-      "firstName": "Eueu",
-      "lastName": "Jahw",
+      "firstName": "Eueu3je",
+      "lastName": "Jahwwywh",
       "number": "null",
       "amount": 700,
       "village": "Kalana",
@@ -42,6 +42,19 @@
           "field": "Record Date",
           "oldVal": "03/12/2026",
           "newVal": "02/12/2026"
+        }
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_o0bwxyjd4",
+      "actionType": "details_updated",
+      "shortLabel": "Name Updated",
+      "fieldDiffs": [
+        {
+          "field": "Customer Name",
+          "oldVal": "Eueu Jahw",
+          "newVal": "Eueu3je Jahwwywh"
         }
       ],
       "date": "2026-12-03"
