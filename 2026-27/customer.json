@@ -509,7 +509,7 @@
       "amount": 800,
       "village": "Kalana",
       "date": "2026-12-03",
-      "paymentDone": false
+      "paymentDone": true
     }
   ],
   "history": [
@@ -873,6 +873,12 @@
       "oldAmount": 200,
       "newAmount": 800,
       "amountDelta": 600,
+      "date": "2026-12-03"
+    },
+    {
+      "userId": "_m1u3re7kd",
+      "actionType": "payment_paid",
+      "paymentAmount": 800,
       "date": "2026-12-03"
     }
   ]
