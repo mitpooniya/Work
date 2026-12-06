@@ -601,6 +601,28 @@
       "village": "Rakhi",
       "date": "2026-12-04",
       "paymentDone": false
+    },
+    {
+      "id": "_14f0hhwxe",
+      "firstName": "मेहरचंद",
+      "lastName": "चोपड़ा",
+      "number": "null",
+      "amount": 1000,
+      "village": "Kalana",
+      "date": "2026-12-06",
+      "paymentDone": false,
+      "importedFrom": "2025-26",
+      "linkedSource": {
+        "session": "2025-26",
+        "customerId": "_swg7ip5za"
+      },
+      "importDetails": {
+        "fromSession": "2025-26",
+        "oldAmount": 600,
+        "addedAmount": 400,
+        "finalAmount": 1000,
+        "oldDate": "15/01/2026"
+      }
     }
   ],
   "history": [
@@ -963,6 +985,16 @@
       "actionType": "payment_paid",
       "paymentAmount": 500,
       "date": "2026-12-04"
+    },
+    {
+      "userId": "_14f0hhwxe",
+      "actionType": "import",
+      "fromSession": "2025-26",
+      "oldAmount": 600,
+      "addedAmount": 400,
+      "finalAmount": 1000,
+      "oldDate": "15/01/2026",
+      "date": "2026-12-06"
     }
   ]
 }
