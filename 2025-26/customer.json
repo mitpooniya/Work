@@ -349,7 +349,9 @@
       "amount": 600,
       "village": "Kalana",
       "date": "2026-01-15",
-      "paymentDone": false
+      "paymentDone": false,
+      "movedToSession": "2026-27",
+      "movedCustomerId": "_14f0hhwxe"
     },
     {
       "id": "_kqvh9e1um",
