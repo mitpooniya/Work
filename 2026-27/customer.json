@@ -632,7 +632,7 @@
       "amount": 2000,
       "village": "Dungrana",
       "date": "2026-12-05",
-      "paymentDone": false
+      "paymentDone": true
     }
   ],
   "history": [
@@ -1004,6 +1004,12 @@
       "addedAmount": 400,
       "finalAmount": 1000,
       "oldDate": "15/01/2026",
+      "date": "2026-12-06"
+    },
+    {
+      "userId": "_fm9u9wd7f",
+      "actionType": "payment_paid",
+      "paymentAmount": 2000,
       "date": "2026-12-06"
     }
   ]
