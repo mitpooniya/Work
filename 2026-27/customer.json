@@ -653,6 +653,16 @@
       "village": "Kalana",
       "date": "2026-12-06",
       "paymentDone": false
+    },
+    {
+      "id": "_c9l48js6e",
+      "firstName": "बनवारी",
+      "lastName": "छिप्पा",
+      "number": "null",
+      "amount": 1000,
+      "village": "Kalana",
+      "date": "2026-12-07",
+      "paymentDone": false
     }
   ],
   "history": [
