@@ -663,6 +663,16 @@
       "village": "Kalana",
       "date": "2026-12-07",
       "paymentDone": false
+    },
+    {
+      "id": "_3jqs3pi70",
+      "firstName": "कृष्ण",
+      "lastName": "ठाकर",
+      "number": "null",
+      "amount": 1300,
+      "village": "Kalana",
+      "date": "2026-12-07",
+      "paymentDone": false
     }
   ],
   "history": [
