@@ -460,7 +460,7 @@
       "amount": 600,
       "village": "Dungrana",
       "date": "2026-11-28",
-      "paymentDone": false
+      "paymentDone": true
     },
     {
       "id": "_bma997x8c",
@@ -1167,6 +1167,12 @@
       "actionType": "payment_paid",
       "paymentAmount": 1000,
       "date": "2026-12-11"
+    },
+    {
+      "userId": "_gozr74fyp",
+      "actionType": "payment_paid",
+      "paymentAmount": 600,
+      "date": "2026-12-12"
     }
   ]
 }
