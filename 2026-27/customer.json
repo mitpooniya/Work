@@ -760,7 +760,7 @@
       "firstName": "छोटूराम",
       "lastName": "महला",
       "number": "null",
-      "amount": 2300,
+      "amount": 2500,
       "village": "Dungrana",
       "date": "2026-12-12",
       "paymentDone": false
@@ -1189,6 +1189,14 @@
       "userId": "_5bcau5v52",
       "actionType": "payment_paid",
       "paymentAmount": 500,
+      "date": "2026-12-13"
+    },
+    {
+      "userId": "_rqwuwcygd",
+      "actionType": "amount_updated",
+      "oldAmount": 2300,
+      "newAmount": 2500,
+      "amountDelta": 200,
       "date": "2026-12-13"
     }
   ]
