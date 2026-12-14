@@ -320,7 +320,7 @@
       "amount": 800,
       "village": "Kalana",
       "date": "2026-11-18",
-      "paymentDone": false
+      "paymentDone": true
     },
     {
       "id": "_731ge5yhu",
@@ -1236,6 +1236,12 @@
     },
     {
       "userId": "_4u1bdhlbk",
+      "actionType": "payment_paid",
+      "paymentAmount": 800,
+      "date": "2026-12-14"
+    },
+    {
+      "userId": "_31qkf9pav",
       "actionType": "payment_paid",
       "paymentAmount": 800,
       "date": "2026-12-14"
