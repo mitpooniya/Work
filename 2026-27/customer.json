@@ -726,7 +726,8 @@
       "amount": 600,
       "village": "Rakhi",
       "date": "2026-12-10",
-      "paymentDone": false
+      "paymentDone": true,
+      "paidAt": "2026-12-16T14:52:15.555Z"
     },
     {
       "id": "_i6kqlkw08",
@@ -1255,6 +1256,12 @@
       "actionType": "payment_paid",
       "paymentAmount": 800,
       "date": "2026-12-14"
+    },
+    {
+      "userId": "_7ykr86598",
+      "actionType": "payment_paid",
+      "paymentAmount": 600,
+      "date": "2026-12-16"
     }
   ]
 }
