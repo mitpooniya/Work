@@ -798,6 +798,16 @@
       "village": "Kalana",
       "date": "2026-12-15",
       "paymentDone": false
+    },
+    {
+      "id": "_acdq1ply5",
+      "firstName": "रामनिवास",
+      "lastName": "चोपड़ा",
+      "number": "null",
+      "amount": 700,
+      "village": "Other",
+      "date": "2026-12-17",
+      "paymentDone": false
     }
   ],
   "history": [
