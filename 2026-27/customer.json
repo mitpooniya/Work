@@ -510,7 +510,7 @@
       "firstName": "सुभाष",
       "lastName": "भाकर",
       "number": "null",
-      "amount": 3000,
+      "amount": 1600,
       "village": "Kalana",
       "date": "2026-11-30",
       "paymentDone": false
@@ -1272,6 +1272,14 @@
       "actionType": "payment_paid",
       "paymentAmount": 600,
       "date": "2026-12-16"
+    },
+    {
+      "userId": "_p3pxnjs5b",
+      "actionType": "amount_updated",
+      "oldAmount": 3000,
+      "newAmount": 1600,
+      "amountDelta": -1400,
+      "date": "2026-12-19"
     }
   ]
 }
