@@ -831,7 +831,7 @@
     },
     {
       "id": "_80yxw5zdq",
-      "firstName": "पहलाद",
+      "firstName": "प्रहलाद",
       "lastName": "चोपड़ा",
       "number": "null",
       "amount": 1500,
@@ -1315,6 +1315,19 @@
       "userId": "_qyj4pq7w1",
       "actionType": "payment_paid",
       "paymentAmount": 1000,
+      "date": "2026-12-19"
+    },
+    {
+      "userId": "_80yxw5zdq",
+      "actionType": "details_updated",
+      "shortLabel": "Name Updated",
+      "fieldDiffs": [
+        {
+          "field": "Customer Name",
+          "oldVal": "पहलाद चोपड़ा",
+          "newVal": "प्रहलाद चोपड़ा"
+        }
+      ],
       "date": "2026-12-19"
     }
   ]
