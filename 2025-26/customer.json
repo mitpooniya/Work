@@ -700,7 +700,8 @@
       "amount": 1000,
       "village": "Kalana",
       "date": "2025-12-12",
-      "paymentDone": false
+      "paymentDone": true,
+      "number": "null"
     },
     {
       "id": "_4fviemuqn",
@@ -3318,6 +3319,12 @@
       "type": "Session Migration",
       "message": "Moved to 2026-27 session",
       "timestamp": "2026-11-26T13:52:16.576Z"
+    },
+    {
+      "userId": "_njjmlfucg",
+      "actionType": "payment_paid",
+      "paymentAmount": 1000,
+      "date": "2026-12-22"
     }
   ]
 }
