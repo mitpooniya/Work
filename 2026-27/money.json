@@ -257,6 +257,12 @@
       "inCash": 1400,
       "dieselExp": 0,
       "otherExp": 2000
+    },
+    {
+      "date": "2026-12-25",
+      "inCash": 0,
+      "dieselExp": 1500,
+      "otherExp": 1100
     }
   ]
 }
