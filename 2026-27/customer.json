@@ -947,7 +947,7 @@
       "firstName": "बीरबल",
       "lastName": "कस्वा",
       "number": "null",
-      "amount": 500,
+      "amount": 600,
       "village": "Rakhi",
       "date": "2026-12-24",
       "paymentDone": false
@@ -1460,6 +1460,14 @@
       "actionType": "payment_paid",
       "paymentAmount": 700,
       "date": "2026-12-25"
+    },
+    {
+      "userId": "_30ivlhch5",
+      "actionType": "amount_updated",
+      "oldAmount": 500,
+      "newAmount": 600,
+      "amountDelta": 100,
+      "date": "2026-12-26"
     }
   ]
 }
