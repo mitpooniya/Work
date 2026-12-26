@@ -39,6 +39,16 @@
       "village": "Kalana",
       "date": "2022-11-25",
       "paymentDone": false
+    },
+    {
+      "id": "_lsm7i7msw",
+      "firstName": "रामकार",
+      "lastName": "कस्वा",
+      "number": "null",
+      "amount": 1000,
+      "village": "Kalana",
+      "date": "2022-11-25",
+      "paymentDone": false
     }
   ],
   "history": []
