@@ -1,0 +1,15 @@
+{
+  "customers": [
+    {
+      "id": "_vcxg9px59",
+      "firstName": "जिताराम",
+      "lastName": "बिजारणियां",
+      "number": "null",
+      "amount": 800,
+      "village": "Dungrana",
+      "date": "2022-11-08",
+      "paymentDone": false
+    }
+  ],
+  "history": []
+}
