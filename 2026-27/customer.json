@@ -327,7 +327,7 @@
       "firstName": "लीछु",
       "lastName": "पड़गड",
       "number": "null",
-      "amount": 500,
+      "amount": 1000,
       "village": "Kalana",
       "date": "2026-11-18",
       "paymentDone": false
@@ -1487,6 +1487,14 @@
       "oldAmount": 500,
       "newAmount": 600,
       "amountDelta": 100,
+      "date": "2026-12-26"
+    },
+    {
+      "userId": "_731ge5yhu",
+      "actionType": "amount_updated",
+      "oldAmount": 500,
+      "newAmount": 1000,
+      "amountDelta": 500,
       "date": "2026-12-26"
     }
   ]
