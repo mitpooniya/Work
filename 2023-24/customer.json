@@ -1,0 +1,15 @@
+{
+  "customers": [
+    {
+      "id": "_fk2xq5j7e",
+      "firstName": "चन्द्रसिह",
+      "lastName": "गोदारा",
+      "number": "null",
+      "amount": 500,
+      "village": "Dungrana",
+      "date": "2024-01-01",
+      "paymentDone": false
+    }
+  ],
+  "history": []
+}
