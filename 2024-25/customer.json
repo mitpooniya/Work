@@ -1,4 +1,15 @@
 {
-  "customers": [],
+  "customers": [
+    {
+      "id": "_ip9yx76py",
+      "firstName": "श्रत",
+      "lastName": "यय",
+      "number": "null",
+      "amount": 700,
+      "village": "Other",
+      "date": "2026-12-27",
+      "paymentDone": false
+    }
+  ],
   "history": []
 }
