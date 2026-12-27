@@ -5,11 +5,10 @@
       "firstName": "Xh",
       "lastName": "Hh",
       "number": "null",
-      "amount": 100,
+      "amount": 900,
       "village": "Kalana",
       "date": "2025-01-01",
-      "paymentDone": true,
-      "paidAt": "2026-12-27T02:34:12.458Z"
+      "paymentDone": false
     }
   ],
   "history": [
@@ -17,6 +16,20 @@
       "userId": "_uxiidbg0n",
       "actionType": "payment_paid",
       "paymentAmount": 100,
+      "date": "2026-12-27"
+    },
+    {
+      "userId": "_uxiidbg0n",
+      "actionType": "amount_updated",
+      "oldAmount": 100,
+      "newAmount": 900,
+      "amountDelta": 800,
+      "date": "2026-12-27"
+    },
+    {
+      "userId": "_uxiidbg0n",
+      "actionType": "payment_pending",
+      "paymentAmount": 900,
       "date": "2026-12-27"
     }
   ]
