@@ -8,8 +8,16 @@
       "amount": 100,
       "village": "Kalana",
       "date": "2025-01-01",
-      "paymentDone": false
+      "paymentDone": true,
+      "paidAt": "2026-12-27T02:34:12.458Z"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "userId": "_uxiidbg0n",
+      "actionType": "payment_paid",
+      "paymentAmount": 100,
+      "date": "2026-12-27"
+    }
+  ]
 }
