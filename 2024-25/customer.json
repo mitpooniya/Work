@@ -1,36 +1,4 @@
 {
-  "customers": [
-    {
-      "id": "_uxiidbg0n",
-      "firstName": "Xh",
-      "lastName": "Hh",
-      "number": "null",
-      "amount": 900,
-      "village": "Kalana",
-      "date": "2025-01-01",
-      "paymentDone": false
-    }
-  ],
-  "history": [
-    {
-      "userId": "_uxiidbg0n",
-      "actionType": "payment_paid",
-      "paymentAmount": 100,
-      "date": "2026-12-27"
-    },
-    {
-      "userId": "_uxiidbg0n",
-      "actionType": "amount_updated",
-      "oldAmount": 100,
-      "newAmount": 900,
-      "amountDelta": 800,
-      "date": "2026-12-27"
-    },
-    {
-      "userId": "_uxiidbg0n",
-      "actionType": "payment_pending",
-      "paymentAmount": 900,
-      "date": "2026-12-27"
-    }
-  ]
+  "customers": [],
+  "history": []
 }
