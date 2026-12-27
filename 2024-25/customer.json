@@ -1,0 +1,15 @@
+{
+  "customers": [
+    {
+      "id": "_uxiidbg0n",
+      "firstName": "Xh",
+      "lastName": "Hh",
+      "number": "null",
+      "amount": 100,
+      "village": "Kalana",
+      "date": "2025-01-01",
+      "paymentDone": false
+    }
+  ],
+  "history": []
+}
