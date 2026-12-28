@@ -18,7 +18,8 @@
       "amount": 1000,
       "village": "Kalana",
       "date": "2026-10-21",
-      "paymentDone": false
+      "paymentDone": true,
+      "paidAt": "2026-12-28T13:27:49.050Z"
     },
     {
       "id": "_wehc8gy2n",
@@ -1551,6 +1552,12 @@
       "userId": "_hft3968i7",
       "actionType": "payment_paid",
       "paymentAmount": 400,
+      "date": "2026-12-28"
+    },
+    {
+      "userId": "_z98dekb7f",
+      "actionType": "payment_paid",
+      "paymentAmount": 1000,
       "date": "2026-12-28"
     }
   ]
