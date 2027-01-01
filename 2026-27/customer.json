@@ -433,7 +433,7 @@
       "firstName": "राजेन्द्र",
       "lastName": "ढाका",
       "number": "null",
-      "amount": 3000,
+      "amount": 3700,
       "village": "Kalana",
       "date": "2026-11-26",
       "paymentDone": false
@@ -1571,6 +1571,14 @@
       "userId": "_731ge5yhu",
       "actionType": "payment_paid",
       "paymentAmount": 1000,
+      "date": "2027-01-01"
+    },
+    {
+      "userId": "_nxumf6jq2",
+      "actionType": "amount_updated",
+      "oldAmount": 3000,
+      "newAmount": 3700,
+      "amountDelta": 700,
       "date": "2027-01-01"
     }
   ]
